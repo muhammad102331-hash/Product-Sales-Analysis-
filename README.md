@@ -8,9 +8,8 @@ It highlights key performance indicators (KPIs), category insights, regional per
 
 ## 📸 **Dashboard Preview**
 
-```md
-![Dashboard](Product%20sales.png)
-```
+![Dashboard](https://raw.githubusercontent.com/muhammad102331-hash/Product-Sales-Analysis-/main/Product%20sales.png)
+
 
 ---
 
